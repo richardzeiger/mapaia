@@ -1,30 +1,30 @@
 # Mapa IA Brasil
 
-> Mapa aberto e gratuito das startups brasileiras com a inteligência artificial no centro do produto. Edição 02, novembro de 2026: 232 startups em 12 segmentos, 138 com selo AI-native, 70 novas nesta edição. As startups do mapa captaram mais de R$ 7 bilhões desde 2022 em 183 rodadas com valor divulgado; 43 gestoras brasileiras de venture capital investem nelas. Curadoria mensal da MSW Capital, gestora de venture capital.
+> Mapa aberto e gratuito das startups brasileiras com a inteligência artificial no centro do produto. Edição 03, dezembro de 2026: 282 startups em 12 segmentos, 176 com selo AI-native, 8 com selo Physical AI (hardware próprio com IA embarcada, novo nesta edição) e 50 novas nesta edição. As startups do mapa captaram mais de R$ 7,5 bilhões desde 2022 em 203 rodadas com valor divulgado; 45 gestoras brasileiras de venture capital investem nelas. Curadoria mensal da MSW Capital, gestora brasileira de venture capital.
 
-Critérios para entrar: ser brasileira (fundada por brasileiros ou nascida no Brasil), ter um produto em uso, ter a IA como parte essencial do produto e se apresentar publicamente como empresa de IA. Selo AI-native: fundadas a partir de 2022 com a IA no centro do produto desde a origem.
+Critérios para entrar: ser brasileira (fundada por brasileiros ou nascida no Brasil), ter um produto em uso, ter a IA como parte essencial do produto e se apresentar publicamente como empresa de IA. Selo AI-native: fundadas a partir de 2022 com a IA no centro do produto desde a origem. Selo Physical AI: startups que desenvolvem hardware próprio com IA embarcada, como robôs, drones, embarcações, câmeras e sensores.
 
 ## Páginas
 
-- [Mapa interativo](https://mapaiabr.com.br/): mapa por segmento, lista, aba VCs em IA e aba IA News (notícias das startups do mapa)
-- [Lista completa das 232 startups](https://mapaiabr.com.br/startups.html)
-- [VCs brasileiros que investem em IA](https://mapaiabr.com.br/vcs-ia.html): 43 gestoras
-- [Startups de IA em Infraestrutura e Modelos](https://mapaiabr.com.br/startups-ia-infraestrutura-e-modelos.html): 20 startups
+- [Mapa interativo](https://mapaiabr.com.br/): mapa por segmento, lista, aba VCs em IA, aba IA News (notícias das startups do mapa) e aba Newsletter (resumo mensal da edição, com os números, as novas startups e os primeiros insights)
+- [Lista completa das 282 startups](https://mapaiabr.com.br/startups.html)
+- [VCs brasileiros que investem em IA](https://mapaiabr.com.br/vcs-ia.html): 45 gestoras
+- [Startups de IA em Infraestrutura e Modelos](https://mapaiabr.com.br/startups-ia-infraestrutura-e-modelos.html): 23 startups
 - [Startups de IA em Dev Tools e Dados](https://mapaiabr.com.br/startups-ia-dev-tools-e-dados.html): 11 startups
-- [Startups de IA em Agentes e Automação](https://mapaiabr.com.br/startups-ia-agentes-e-automacao.html): 29 startups
-- [Startups de IA em Atendimento e Vendas](https://mapaiabr.com.br/startups-ia-atendimento-e-vendas.html): 23 startups
-- [Startups de IA em Saúde](https://mapaiabr.com.br/startups-ia-saude.html): 25 startups
-- [Startups de IA em Finanças e Seguros](https://mapaiabr.com.br/startups-ia-financas-e-seguros.html): 22 startups
-- [Startups de IA em Jurídico](https://mapaiabr.com.br/startups-ia-juridico.html): 13 startups
-- [Startups de IA em RH e Educação](https://mapaiabr.com.br/startups-ia-rh-e-educacao.html): 16 startups
-- [Startups de IA em Varejo e Marketing](https://mapaiabr.com.br/startups-ia-varejo-e-marketing.html): 32 startups
-- [Startups de IA em Agro](https://mapaiabr.com.br/startups-ia-agro.html): 11 startups
-- [Startups de IA em Indústria e Logística](https://mapaiabr.com.br/startups-ia-industria-e-logistica.html): 19 startups
-- [Startups de IA em Segurança e Antifraude](https://mapaiabr.com.br/startups-ia-seguranca-e-antifraude.html): 11 startups
+- [Startups de IA em Agentes e Automação](https://mapaiabr.com.br/startups-ia-agentes-e-automacao.html): 38 startups
+- [Startups de IA em Atendimento e Vendas](https://mapaiabr.com.br/startups-ia-atendimento-e-vendas.html): 32 startups
+- [Startups de IA em Saúde](https://mapaiabr.com.br/startups-ia-saude.html): 28 startups
+- [Startups de IA em Finanças e Seguros](https://mapaiabr.com.br/startups-ia-financas-e-seguros.html): 26 startups
+- [Startups de IA em Jurídico](https://mapaiabr.com.br/startups-ia-juridico.html): 15 startups
+- [Startups de IA em RH e Educação](https://mapaiabr.com.br/startups-ia-rh-e-educacao.html): 19 startups
+- [Startups de IA em Varejo e Marketing](https://mapaiabr.com.br/startups-ia-varejo-e-marketing.html): 40 startups
+- [Startups de IA em Agro](https://mapaiabr.com.br/startups-ia-agro.html): 12 startups
+- [Startups de IA em Indústria e Logística](https://mapaiabr.com.br/startups-ia-industria-e-logistica.html): 22 startups
+- [Startups de IA em Segurança e Antifraude](https://mapaiabr.com.br/startups-ia-seguranca-e-antifraude.html): 16 startups
 
 ## English
 
-Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI at the core of their product, curated monthly by MSW Capital, a Brazilian venture capital firm. Edition 02 (November 2026): 232 startups in 12 segments, 138 with the AI-native badge; startups on the map have raised more than R$ 7 billion since 2022; 43 Brazilian VC firms invest in them. English pages:
+Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI at the core of their product, curated monthly by MSW Capital, a Brazilian venture capital firm. Edition 03 (December 2026): 282 startups in 12 segments, 176 with the AI-native badge and 8 with the new Physical AI badge (own hardware with embedded AI); startups on the map have raised more than R$ 7.5 billion since 2022; 45 Brazilian VC firms invest in them. English pages:
 
 - [Brazilian AI startups: full list](https://mapaiabr.com.br/en/brazilian-ai-startups.html)
 - [Brazilian VCs investing in AI](https://mapaiabr.com.br/en/brazilian-vcs-investing-in-ai.html)
@@ -45,6 +45,7 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 
 ### Infraestrutura e Modelos
 
+- ASALYS (AI-native): Camada que resolve localmente parte das chamadas a modelos de IA e reduz custo. Site: https://asalys.pages.dev
 - Boreal: AI Gateway e ambiente de IA privada para empresas operarem IA com governança. Site: https://boreal.ia.br
 - Camile AI (AI-native): Entidades digitais de IA com memória e aprendizado contínuos para pessoas e empresas. Site: https://camileai.com
 - Dharma AI (AI-native): Small language models especializados para empresas, rodando on-premise. Site: https://dharma-ai.com
@@ -52,10 +53,12 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Hakutaku (AI-native): Clones de IA de founders e executivos para agentes usarem seu julgamento. Site: https://hakutaku.ai
 - IARIS (AI-native): Produtos de IA para certificação de processos, como monitoramento de provas online. Site: https://iaris.com
 - infinity6 (AI-native): Modelos de IA treinados nos dados do cliente para precificação e previsão. Site: https://infinity6.ai
+- Lero (AI-native): Voz de IA brasileira: modelos de fala, escuta e agentes ao vivo com sotaque do Brasil. Site: https://lero.studio
 - Licinexus (AI-native): Modelos de IA próprios para licitação pública, treinados em editais e contratos brasileiros. Site: https://licinexus.com.br
 - Mangaba AI (AI-native): Modelos de linguagem treinados por setor, rodando como agentes em servidores no Brasil. Site: https://mangaba.ia.br
 - Maritaca AI (AI-native): Modelos de linguagem Sabiá treinados para o português e o contexto brasileiro. Site: https://maritaca.ai
 - Music.AI (Moises): Plataforma de IA para separação, masterização e processamento de áudio e música. Site: https://music.ai
+- MyBrain.ai: Cérebro digital pessoal que organiza arquivos, notas e conversas com IA. Site: https://mybrain.ai
 - Nekt (AI-native): Plataforma de dados que serve contexto governado para agentes de IA. Site: https://nekt.com
 - NeoSpace (AI-native): Large Data Models treinados nos dados de bancos, varejo e telecom. Site: https://neospace.ai
 - NeuralMind (AI-native): LLMs e agentes de IA para setores jurídico, regulatório e financeiro. Site: https://neuralmind.ai
@@ -92,19 +95,28 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - DGenny (AI-native): Agente de IA que cota e negocia compras B2B com fornecedores via WhatsApp. Site: https://dgenny.com.br
 - Drachma: Agentes de IA sob medida que consultam dados e executam ações nos sistemas da empresa. Site: https://drachma.xyz
 - Dynadok (AI-native): Coleta, extração, validação e análise antifraude de documentos com IA. Site: https://dynadok.com
+- EV Digital-IA (AI-native): Operação de IA por área da empresa, com governança e segurança. Site: https://evdigital-ia.com
+- Feixe Labs (AI-native): Agentes de IA e automações sob medida para operações e vendas de empresas. Site: https://feixe.ai
 - Freedom AI (AI-native): Agentes de IA que executam processos ponta a ponta em médias e grandes empresas. Site: https://freedomai.com.br
+- Graviq AI Workforce (AI-native): Agentes de IA que operam rotinas de PMEs por área, com aprovação humana. Site: https://workforce.graviq.com.br
+- HomoDeus (AI-native): Laboratório de IA que cria agentes em produção sobre os dados de grandes empresas. Site: https://homodeus.co
+- IAgentics (AI-native): Agentes de IA para compras e gestão de ativos, integrados ao ERP do cliente. Site: https://iagentics.com.br
 - Inner AI: Workspace com dezenas de modelos de IA para produtividade e criação. Site: https://innerai.com
 - Jabuti AGI (AI-native): Agentes de IA autônomos para atendimento e operações em canais digitais regulados. Site: https://jabutiagi.com
 - LabMessage (AI-native): Agentes de IA que automatizam atendimento, vendas e agendamentos pelo WhatsApp. Site: https://labmessage.com.br
 - lOrdly (AI-native): IA que identifica onde negócios digitais perdem receita e qual ação priorizar. Site: https://lordly.io
 - lubi.bot (AI-native): Funcionários de IA para cada função da empresa, com aprovação humana das entregas. Site: https://lubi.bot
+- Match IT: Plataforma de workflows com agentes de IA para processos corporativos. Site: https://site.matchit.com.br
 - Nama (AI-native): Conecta documentos e dados da empresa para a IA gerar trabalho auditável. Site: https://nama.ai
+- Northway (AI-native): Agentes de IA no WhatsApp, ligados ao ERP e CRM, que operam atendimento, vendas e cobrança de empresas. Site: https://thenorthway.com.br
 - partnersAI (AI-native): Diagnóstico de operação e agentes de IA com aprovação humana em plataforma própria. Site: https://partnersai.com.br
 - PodBasePro (AI-native): Site e estúdio operacional com IA para produzir e publicar episódios de podcast. Site: https://podbasepro.com
 - ProAgentes (AI-native): Funcionários digitais de IA que assumem processos inteiros de pequenas empresas. Site: https://proagentes.ai
+- Qilbee (AI-native): Plataforma que coordena agentes de IA dentro dos sistemas das empresas. Site: https://qilbee.io
 - Runflow (AI-native): Sistema operacional para criar, operar e governar agentes de IA em grandes empresas. Site: https://runflow.ai
 - Salesbud (AI-native): Sistema operacional de receita que grava conversas e automatiza rotinas comerciais. Site: https://salesbud.com.br
 - Settle (AI-native): Mais de 100 agentes de IA que leem, filtram e pontuam editais de licitações públicas. Site: https://settlegov.com
+- Sincron IA (AI-native): Automação com IA sob medida e produtos próprios como a Secretaria24h. Site: https://sincronia.digital
 - StaryaAI (AI-native): Agentes de IA e plataforma para levar a IA ao trabalho nas empresas. Site: https://starya.ai
 - Sublime (AI-native): Agentes de IA que executam processos de negócio de ponta a ponta. Site: https://sublime.am
 - Taicor: Agentes de IA sob medida, conectados aos sistemas da empresa e implantados em dias. Site: https://taicor.ai
@@ -118,20 +130,29 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - AIDA (AI-native): IA generativa que analisa 100% das conversas de atendimento e gera decisões. Site: https://aidacx.com.br
 - Aliado (AI-native): IA que analisa conversas de venda em lojas físicas e alerta em tempo real. Site: https://alia.do
 - AwSales (AI-native): Infraestrutura autônoma de agentes de IA para vendas e atendimento em empresas. Site: https://awsales.io
+- Caccao (AI-native): Plataforma agêntica de inteligência comercial B2B, operada com especialistas. Site: https://caccao.ai
 - Cloud Humans: Atendimento ao cliente com a agente de IA ClaudIA para startups. Site: https://cloudhumans.com
 - Cogni2 (AI-native): Agentes de IA que automatizam jornadas de atendimento, vendas e cobrança. Site: https://cogni2.com
 - ColmeIA: Plataforma de atendimento conversacional com agentes de IA para grandes empresas. Site: https://colmeia.cx
 - Elephan.AI (AI-native): Inteligência de receita que transforma conversas de vendas em dados no CRM. Site: https://elephan.ai
 - Fintalk: IA conversacional para cobrança e negociação por WhatsApp, voz e e-mail. Site: https://fintalk.ai
 - FlakeDesk: CRM com WhatsApp e agentes de IA para atendimento e vendas do time. Site: https://flakedesk.com
+- Fykos (AI-native): Agentes de IA que alteram como o produto é exposto na internet para que eles sejam encontrados por IA. Site: https://fykos.com.br
+- Gaio: Automação de resposta e vendas no Instagram. Site: https://gaio.io
+- Grooven (AI-native): Agentes de IA que atendem, qualificam e vendem no WhatsApp para e-commerce. Além de serem customer sucess. Site: https://grooven.ai
+- Imersa (AI-native): Copiloto de vendas com IA que treina vendedores por voz com compradores simulados. Site: https://imersa.com.br
+- Khal (AI-native): Agentes de IA para atendimento, vendas e retenção, com clientes como Hapvida e Cogna. Site: https://khal.ai
+- KivoHub (AI-native): Agentes de IA no WhatsApp que qualificam leads e agendam 24h para clínicas e escritórios. Site: https://kivohub.ai
 - Lastro: Assistente de IA no WhatsApp que faz o primeiro atendimento de imobiliárias. Site: https://lastro.co
 - Leads Per Hour (AI-native): Agentes de IA para prospecção, coaching de calls e treino de SDRs B2B. Site: https://leadsperhour.com
 - Loopia (AI-native): Agentes de IA para atendimento e vendas de e-commerces e marketplaces. Site: https://loopia.com.br
 - MeetRox (AI-native): IA que grava reuniões de vendas, preenche o CRM e gera insights. Site: https://meetrox.ai
 - Neotrip (AI-native): Agentes de IA treinados para cada hotel que atendem hóspedes e aumentam reservas diretas. Site: https://neotrip.ai
+- Nozhub (AI-native): Agente de IA que atende, qualifica e vende 24h no WhatsApp, Instagram e site. Site: https://nozhub.com
 - Nuvia (AI-native): Agentes de IA que qualificam leads e agendam reuniões em vários canais. Site: https://nuvia.ai
 - PitchYes (AI-native): IA de voz que automatiza ligações de prospecção de vendas. Site: https://pitchyes.com.br
 - Plaza: Plataforma de IA para imobiliárias, do atendimento à locação. Site: https://useplaza.com.br
+- Plugflow (AI-native): CRM para WhatsApp com agente de IA como módulo. Site: https://plugflow.com.br
 - Reckup Lead (AI-native): Agentes de IA que atendem e vendem no WhatsApp e no Instagram. Site: https://reckuplead.com
 - Sellera.ai (AI-native): IA que automatiza vendas da geração de leads ao fechamento em vários canais. Site: https://sellera.ai
 - Strataflow (AI-native): Sistema operacional de go-to-market com copiloto de IA para SaaS B2B. Site: https://strataflow.co
@@ -159,7 +180,10 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Portal Telemedicina: Plataforma de laudos a distância com IA que prioriza exames urgentes. Site: https://portaltelemedicina.com.br
 - Revena (AI-native): Agentes de IA que leem dados clínicos e automatizam o faturamento médico de hospitais. Site: https://revena.com.br
 - Rivio (AI-native): Agentes de IA que reduzem perdas no ciclo de receita de hospitais. Site: https://rivio.com.br
+- RunAI (AI-native): Hub de corrida com treinos por IA, treinador, comunidade e loja. Site: https://runai.com.br
+- Skedia (AI-native): Sistema financeiro para clínicas que automatiza faturamento e evita glosas. Site: https://skedia.com.br
 - Sofya (AI-native): LLM médico próprio para documentação por voz e apoio à decisão clínica. Site: https://sofya.ai
+- Suridata: Organiza dados de operadoras de saúde para reduzir custos e reajustes. Site: https://suridata.com.br
 - Viziomed: IA que detecta lesões em exames de imagem e apoia a navegação de pacientes. Site: https://viziomed.co
 - Voa Health (AI-native): IA que transcreve consultas e gera a documentação clínica para médicos. Site: https://voa.health
 - Vöiston: IA que transforma dados clínicos em laudos, transcrições e decisões para médicos. Site: https://voiston.com
@@ -175,14 +199,18 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Autoinsp: Automatiza a análise de sinistros de seguro auto com agentes de IA e engenharia. Site: https://autoinsp.com
 - Avra (AI-native): Laboratório de IA com modelos preditivos para crédito e decisões de empresas. Site: https://avra.ai
 - BOND (AI-native): Escritório contábil movido a IA para pequenas e médias empresas. Site: https://bond.com.br
+- Cilia: Software de orçamento de sinistros de automóveis que estima o reparo por fotos com IA. Site: https://cilia.com.br
 - Core AI (AI-native): Infraestrutura de crédito white-label com agentes de IA e motores de risco proprietários. Site: https://coreai.com.br
+- Dalio AI (AI-native): Orientação financeira personalizada por IA no WhatsApp. Site: https://oidalio.ai
 - Decade (AI-native): Gestão de patrimônio com IA que consolida investimentos e aponta taxas e ineficiências. Site: https://decade.com
 - Django Technologies (AI-native): App de análise de ações brasileiras com modelos quantitativos e explicações por IA. Site: https://djangotechnologies.com
+- DuoMente (AI-native): Gestão por indicadores para pequenas empresas, com IA como apoio. Site: https://duomente.com.br
 - Gyra+: Plataforma de decisão de crédito para PMEs com IA e Open Finance. Site: https://gyramais.com.br
 - Jota (AI-native): Agente financeiro com IA no WhatsApp para pequenas empresas e MEIs. Site: https://jota.ai
 - Magie (AI-native): Assistente financeiro com IA que faz Pix e paga contas pelo WhatsApp. Site: https://magie.com.br
 - Monest: Agente de IA que negocia e recupera dívidas por WhatsApp e voz. Site: https://monest.com.br
 - Nagro: Análise de crédito com IA para produtores rurais em até 48 horas. Site: https://nagro.com.br
+- Nova (AI-native): Carteira com IA que combina Pix, cartões e Open Finance em cada pagamento. Site: https://explorenova.com.br
 - O2Obots: Agentes de IA que vendem crédito e fazem cobrança para bancos, seguradoras e fintechs. Site: https://o2obots.com
 - Payfy: Cartão corporativo e gestão de despesas com IA que lê comprovantes e audita gastos. Site: https://payfy.io
 - Pilotin (AI-native): Usa IA sobre dados de Open Finance para análise de risco e concessão de crédito. Site: https://pilotin.com.br
@@ -199,12 +227,14 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Enter (AI-native): Agentes de IA que conduzem a defesa de empresas no contencioso de massa. Site: https://getenter.ai
 - Forlex (AI-native): Agente jurídico autônomo LIVIA e sistema operacional para times legais. Site: https://forlex.ai
 - iCartórios (AI-native): IA que confere documentos do ato e redige minutas para cartórios de notas. Site: https://icartorios.com.br
+- InDocs (AI-native): Agentes de IA que transformam contratos em dados e apontam cláusulas, riscos e obrigações. Site: https://indocs.ai
 - Inspira (AI-native): Plataforma de IA para pesquisa, análise e redação jurídica. Site: https://inspira.legal
 - Jurídico AI (AI-native): Assistente de IA para advogados redigirem e analisarem peças processuais. Site: https://juridico.ai
 - Lexter.ai: Especialistas virtuais de IA que redigem peças e acompanham processos. Site: https://lexter.ai
-- MinutaIA (AI-native): Gera minutas e documentos jurídicos complexos com IA generativa. Vendida para a Jusbrasil em ago/2026. Site: https://minutaia.com.br
+- MinutaIA (AI-native): Gera minutas e documentos jurídicos complexos com IA generativa. Site: https://minutaia.com.br
 - Quill (AI-native): IA que analisa documentos de transações imobiliárias e aponta pendências. Site: https://quill.com.br
 - RegDoor (AI-native): Infraestrutura regulatória com IA para acompanhar e aplicar normas em mais de 60 países. Site: https://regdoor.com
+- Timeshifter (AI-native): IA que captura as atividades de advogados e preenche o timesheet para revisão. Site: https://timeshifter.com.br
 - Turivius: Busca de jurisprudência e jurimetria com IA generativa para advogados. Site: https://turivius.com
 
 ### RH e Educação
@@ -215,6 +245,8 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - InHire: ATS com agentes de IA que executam o trabalho operacional dos times de recrutamento. Site: https://inhire.com.br
 - Jovens Gênios: Plataforma de aprendizagem adaptativa com IA para escolas públicas. Site: https://jovensgenios.com
 - Letrus: IA que corrige redações e desenvolve leitura e escrita nas escolas. Site: https://letrus.com
+- Lyper (AI-native): Motor de estudo adaptativo para concursos e provas. Site: https://lyper.com.br
+- Maria Educação (AI-native): IA com psicometria que cria materiais, avaliações e trilhas para redes de ensino. Site: https://mariaeducacao.com
 - Max.IA: Plataforma de IA que prevê dificuldades e personaliza o estudo de alunos. Site: https://maxia.education
 - Mentora (AI-native): Mentoria de liderança com IA personalizada para cada gestor. Site: https://mentora.ai
 - Roleplays (AI-native): Simulações de roleplay com IA para treinamento comercial e de comunicação de equipes. Site: https://roleplays.com.br
@@ -223,24 +255,33 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Teachy (AI-native): IA que ajuda professores a planejar aulas, criar materiais e corrigir. Site: https://teachy.com.br
 - Yapp (AI-native): Recrutamento operado por agentes de IA da triagem à entrevista. Site: https://yapp.rec.br
 - Yuna (AI-native): App que cria livros infantis personalizados e interativos com IA. Site: https://yunastories.com
+- Zivo (AI-native): Plataforma e consultoria de RH nativo em IA, com agentes sobre dados de pessoas. Site: https://zivo.ai
 - Zorya: Agentes de IA que executam processos de departamento pessoal, como admissão, ponto e folha. Site: https://usezorya.ai
 - Árvore: Plataforma de leitura e escrita com recomendações personalizadas e IA que acompanha a alfabetização dos alunos. Site: https://arvore.com.br
 
 ### Varejo e Marketing
 
 - Aravita (AI-native): IA que prevê demanda de hortifrúti no varejo para reduzir desperdício. Site: https://aravita.com
+- Attuant (AI-native): Sistema próprio de IA que apoia decisões de marketing e vendas de grandes empresas. Site: https://attuant.com
 - B2List: Ecossistema de vendas digital e presencial IA-first que conecta indústria, distribuidor, vendedor e varejista. Site: https://b2list.com.br
 - Birdie: IA que analisa reviews e feedback de consumidores para orientar produtos e marcas. Site: https://birdie.ai
+- Coder Ivy (AI-native): IA comportamental que personaliza vitrines, app e campanhas de cada cliente de e-commerce. Site: https://coderivy.ai
 - deco: Operação de sites e lojas digitais com agentes de IA, cobrando por resultado. Site: https://decocms.com
 - First Answer (AI-native): Monitoramento e otimização da visibilidade de marcas em respostas geradas por IA. Site: https://firstanswer.ai
 - FlyMedia (AI-native): Personagens e influenciadores virtuais criados e operados por IA. Site: https://flymedia.ai
+- FotoImob (AI-native): IA que melhora fotos de imóveis, troca o céu e cria mobília virtual em segundos. Site: https://fotoimob.com.br
 - Futuriza (AI-native): IA generativa que substitui ensaios fotográficos e cria provador virtual para marcas de moda. Site: https://futuriza.io
+- Gaidly (AI-native): App que planeja viagens com IA e vende roteiros de criadores de conteúdo. Site: https://gaidly.com
+- HeadOffice.ai: Agentes autônomos de IA para varejo e franquias, integrados a ERP e CRM. Site: https://headoffice.ai
 - Lucy AI (AI-native): Plataforma de marketing com IA para PMEs, da criação à publicação de campanhas. Site: https://mylucy.ai
 - Maggu AI (AI-native): Copiloto de IA no balcão da farmácia que sugere produtos e orientações em tempo real. Site: https://maggu.ai
 - Meliva: IA generativa que transforma um key visual em centenas de peças de campanha. Site: https://meliva.ai
+- MiMolda: IA que reconhece roupas por foto no WhatsApp. Site: https://mimolda.com.br
 - Neodatamedia: Sistema operacional de marketing com IA para fluxos de trabalho de marcas e agências. Site: https://neodatamedia.com
+- Portulani (AI-native): App de viagem que monta o roteiro com o viajante. Site: https://portulani.com
 - Proffer: Precificação e monitoramento de concorrentes com IA para farmácias. Site: https://proffer.com.br
 - Rastro Neural: Monitora a visibilidade de marcas nas respostas de ChatGPT, Gemini e Perplexity. Site: https://rastroneural.com
+- Rednev (AI-native): Sistema de controle de anúncios para vendedores de e-commerce com IA. Site: https://rednev.com
 - Response Now (AI-native): IA no WhatsApp que atende visitantes de eventos e capta leads para expositores. Site: https://responsenow.com.br
 - Revi (AI-native): Copiloto de marketing e CRM conversacional com IA para e-commerce. Site: https://userevi.com
 - Ruum (AI-native): Decora imóveis vazios em fotos e vídeos com IA e estilos assinados por arquitetos. Site: https://ruum.com.br
@@ -255,7 +296,7 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Uncover: Marketing mix modeling com modelos preditivos para otimizar investimento em mídia. Site: https://uncover.co
 - Unite (AI-native): IA que analisa criativos e resultados para escalar o marketing das marcas. Site: https://unitebr.com
 - Venda.ai (AI-native): Agentes de IA para vendas e atendimento de marcas de varejo no WhatsApp e Instagram. Site: https://venda.ai
-- VERO IA HUB (AI-native): Equipe de agentes de IA que integra dados do varejo para decisões comerciais. Site: https://veroiahub.com.br
+- Vero IA Hub (AI-native): Equipe de agentes de IA que integra dados do varejo para decisões comerciais. Site: https://veroiahub.com.br
 - Visio.ai: Visão computacional e IA para operação e rentabilidade de lojas e franquias. Site: https://visio.ai
 - Winnin: IA que analisa consumo de vídeo online e gera insights para marcas. Site: https://winnin.com
 - Zeca Copiloto: Copiloto de IA que transforma campanhas de trade marketing em pedidos via WhatsApp. Site: https://zeca.ai
@@ -270,8 +311,9 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Brasil Agritest (AI-native): Sistema digital e automatizado com IA para classificação da qualidade de grãos de soja. Site: https://brasilagritest.com.br
 - Cromai: Visão computacional que identifica plantas daninhas e reduz o uso de herbicidas. Site: https://cromai.com.br
 - Neosilos: Câmeras e IA que automatizam a classificação de qualidade de grãos. Site: https://neosilos.com
-- Olho do Dono: Pesagem de bovinos e suínos sem balança com câmeras 3D e IA. Site: https://olhododono.agr.br
+- Olho do Dono (Physical AI): Pesagem de bovinos e suínos sem balança com câmeras 3D e IA. Site: https://olhododono.agr.br
 - SciCrop: Ciência de dados e IA que unem satélite, clima e solo para decisões agrícolas. Site: https://scicrop.com
+- Tarken: Plataforma de gestão de crédito para o agronegócio, posicionada como infraestrutura de IA. Site: https://tarken.ag
 - Tbit: Visão computacional e IA que classificam grãos e sementes por imagem em segundos. Site: https://tbit.com.br
 - Umgrauemeio: Câmeras com IA que detectam focos de incêndio florestal e agrícola em tempo real. Site: https://umgrauemeio.com
 
@@ -281,7 +323,7 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Aignosi (AI-native): Plataforma de IA on-premise para colocar modelos em produção em indústrias reguladas. Site: https://aignosi.com.br
 - Aimirim: Plataforma de IA e controle preditivo que otimiza plantas industriais em tempo real. Site: https://aimirimsti.com.br
 - Arqgen: IA generativa que cria opções de projetos de arquitetura e urbanismo em segundos. Site: https://arqgen.com.br
-- Automni: Robôs autônomos com IA que transformam paleteiras e empilhadeiras em veículos sem operador. Site: https://automni.com.br
+- Automni (Physical AI): Robôs autônomos com IA que transformam paleteiras e empilhadeiras em veículos sem operador. Site: https://automni.com.br
 - Cogtive: SaaS de IA e gêmeos digitais para produtividade na manufatura. Site: https://cogtive.com
 - Datamint: IA para ativos industriais críticos que prevê falhas e prioriza a manutenção. Site: https://datamint.com.br
 - Delfos: IA para operação e manutenção preditiva de parques eólicos e solares. Site: https://delfos.energy
@@ -289,74 +331,84 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Evcomx: Software de otimização, IA aplicada e matemática industrial para siderurgia, mineração, óleo e gás e logística. Site: https://novo.evcomx.com.br
 - Eyna (AI-native): Visão computacional e IA para monitorar operações físicas e transformar imagens em ações. Site: https://eyna.com.br
 - Fu2re: Visão computacional que inspeciona ativos e automatiza leituras para energia e óleo e gás. Site: https://fu2re.com.br
+- MineMind: Agentes de IA para dados técnicos de mineração. Site: https://minemindai.com
 - Morada.ai: IA generativa que atende e qualifica compradores de imóveis para incorporadoras. Site: https://morada.ai
 - MoveInTech (AI-native): Agentes de IA que automatizam operações logísticas e industriais. Site: https://moveintech.com.br
 - Pix Force: Visão computacional para segurança do trabalho e inspeções industriais com drones. Site: https://pixforce.ai
-- TideWise: Embarcações autônomas não tripuladas para inspeção e operações marítimas. Site: https://tidewise.io
-- Tractian: Sensores e IA que preveem falhas de máquinas industriais antes da quebra. Site: https://tractian.com
-- Vega Robotics (AI-native): IA embarcada com visão computacional que inspeciona e conta a produção na fábrica. Site: https://vegarobotics.com.br
+- Speedbird (Physical AI): Drones de entrega autônomos, em operação comercial no Brasil desde 2020. Site: https://speedbird.aero
+- Supplify (AI-native): Compras corporativas com agentes de IA que cotam, negociam e emitem pedidos. Site: https://supplify.io
+- TideWise (Physical AI): Embarcações autônomas não tripuladas para inspeção e operações marítimas. Site: https://tidewise.io
+- Tractian (Physical AI): Sensores e IA que preveem falhas de máquinas industriais antes da quebra. Site: https://tractian.com
+- Vega Robotics (AI-native, Physical AI): IA embarcada com visão computacional que inspeciona e conta a produção na fábrica. Site: https://vegarobotics.com.br
 - Wonder DataLabs (AI-native): Plataforma multiagentes que se conecta aos dados da empresa, monitora e executa ações. Site: https://wonderdatalabs.com
 
 ### Segurança e Antifraude
 
 - AINEXT (AI-native): Plataforma multiagente de IA que audita, opera e corrige ambientes de TI e segurança. Site: https://ainext.com.br
+- BORA (AI-native, Physical AI): Pagamento e autenticação pela palma da mão com sensor próprio. Site: https://bora.id
 - Certta: Identidade digital e antifraude com IA, incluindo detecção de deepfakes. Site: https://certta.ai
 - Duranium: Soluções de segurança baseadas em IA contra fraude e roubo de contas digitais. Site: https://duranium.io
-- Gabriel: Rede de câmeras inteligentes integrada às polícias para prevenir e elucidar crimes. Site: https://gabriel.com.br
+- Gabriel (Physical AI): Rede de câmeras inteligentes integrada às polícias para prevenir e elucidar crimes. Site: https://gabriel.com.br
 - Gryfo: API de reconhecimento facial e prova de vida para identificação e controle de acesso. Site: https://gryfo.com.br
 - Incognia: Identidade baseada em localização e dispositivo para prevenir fraudes em apps. Site: https://incognia.com
+- KonaSense (AI-native): Controla o uso de IA pelos funcionários e evita vazamento de dados para modelos e agentes. Site: https://konasense.com
 - Minds Digital: Biometria de voz e análise comportamental com IA para autenticar e evitar fraudes. Site: https://minds.digital
 - Monuv: Gestão de vídeo em nuvem com IA para câmeras de segurança. Site: https://monuv.com.br
+- NewSeg: Análise de dados e vínculos para polícias e investigações. Site: https://new.seg.br
 - Noleak: Visão computacional que transforma câmeras de segurança em monitoramento ativo. Site: https://noleakdefence.com
 - Pax (AI-native): Plataforma de IA que cruza câmeras e bases públicas para resolver crimes. Site: https://pax.ai
 - Unico: Validação de identidade com biometria facial e IA contra fraudes. Site: https://unico.io
+- Zendrix Defesa (AI-native): Sistemas de IA e autonomia para defesa e infraestrutura crítica. Site: https://zendrix.com.br
+- Zippy: IA que alerta os pais sobre riscos das crianças no Roblox, Discord, WhatsApp e YouTube. Site: https://zippyapp.ai
 
 ## Gestoras que investem nas startups do mapa
 
-- ABSeed Ventures: 4 investidas no mapa. Site: https://www.abseed.com.br
+- 14B: 4 investidas no mapa. Site: https://www.14b.vc
+- ABSeed Ventures: 5 investidas no mapa. Site: https://www.abseed.com.br
 - Airborne Ventures: 3 investidas no mapa. Site: https://www.airborne.ventures
-- Alexia Ventures: 9 investidas no mapa. Site: https://www.alexia.vc
+- Alexia Ventures: 10 investidas no mapa. Site: https://www.alexia.vc
 - Antler Brasil: 3 investidas no mapa. Site: https://www.antler.co/brazil
 - Astella: 3 investidas no mapa. Site: https://www.astella.com.br
 - Atlantico: 2 investidas no mapa. Site: https://www.atlantico.vc
-- Big Bets: 6 investidas no mapa. Site: https://bigbets.tech
+- Big Bets: 8 investidas no mapa. Site: https://bigbets.tech
 - BluStone: 1 investidas no mapa. Site: https://blustone.capital
 - Bossa Invest: 10 investidas no mapa. Site: https://bossainvest.com
-- Canary: 11 investidas no mapa. Site: https://www.canary.com.br
+- Canary: 13 investidas no mapa. Site: https://www.canary.com.br
 - Caravela Capital: 4 investidas no mapa. Site: https://caravela.capital
-- Cloud9 Capital: 2 investidas no mapa. Site: https://www.cloud9capital.com.br
+- Cloud9 Capital: 3 investidas no mapa. Site: https://www.cloud9capital.com.br
 - Copel Ventures: 2 investidas no mapa. Site: https://www.copel.com
-- Crescera Capital: 3 investidas no mapa. Site: https://crescera.com
+- Crescera Capital: 4 investidas no mapa. Site: https://crescera.com
 - Crivo Ventures: 4 investidas no mapa. Site: https://www.crivo.ventures
 - Darwin Startups: 2 investidas no mapa. Site: 
 - DGF Investimentos: 6 investidas no mapa. Site: https://www.dgf.com.br
-- DOMO.VC: 8 investidas no mapa. Site: https://domo.vc
-- Endeavor Catalyst: 3 investidas no mapa. Site: https://endeavor.org
+- DOMO.VC: 9 investidas no mapa. Site: https://domo.vc
+- Endeavor Catalyst: 4 investidas no mapa. Site: https://endeavor.org
 - Endeavor Scale-Up Ventures: 5 investidas no mapa. Site: https://endeavor.org.br
 - Grão: 2 investidas no mapa. Site: https://www.grao.vc
 - Headline Brasil: 5 investidas no mapa. Site: https://www.headline.com
 - HiPartners: 5 investidas no mapa. Site: https://hipartners.com.br
 - Indicator Capital: 5 investidas no mapa. Site: https://indicator.capital
-- Kaszek: 4 investidas no mapa. Site: https://www.kaszek.com
+- Kaszek: 5 investidas no mapa. Site: https://www.kaszek.com
 - Kortex Ventures: 2 investidas no mapa. Site: https://www.kortexventures.com
 - Latitud: 6 investidas no mapa. Site: https://www.latitud.com
-- MAYA Capital: 6 investidas no mapa. Site: https://www.maya.capital
-- monashees: 4 investidas no mapa. Site: https://www.monashees.com
-- MSW Capital: 5 investidas no mapa. Site: https://www.mswcapital.com.br
-- Norte Ventures: 16 investidas no mapa. Site: https://www.norte.ventures
-- NXTP: 4 investidas no mapa. Site: https://www.nxtp.vc
+- MAYA Capital: 8 investidas no mapa. Site: https://www.maya.capital
+- monashees: 8 investidas no mapa. Site: https://www.monashees.com
+- MSW Capital: 7 investidas no mapa. Site: https://www.mswcapital.com.br
+- Norte Ventures: 17 investidas no mapa. Site: https://www.norte.ventures
+- NXTP: 5 investidas no mapa. Site: https://www.nxtp.vc
 - ONEVC: 6 investidas no mapa. Site: https://www.onevc.vc
 - Parceiro Ventures: 3 investidas no mapa. Site: https://parceiroventures.com
 - Positive Ventures: 3 investidas no mapa. Site: https://positive.ventures
 - Quartzo Capital: 2 investidas no mapa. Site: https://quartzocapital.com.br
+- Smart Money Ventures: 2 investidas no mapa. Site: https://www.smartmoney.ventures
 - SP Ventures: 1 investidas no mapa. Site: https://www.spventures.com.br
 - Stamina Ventures: 4 investidas no mapa. Site: https://www.staminavc.com
 - The Yield Lab Latam: 2 investidas no mapa. Site: https://theyieldlablatam.com
 - Valor Capital Group: 2 investidas no mapa. Site: https://valorcapitalgroup.com
 - Verve Capital: 3 investidas no mapa. Site: https://www.vervecapital.us
-- Vivo Ventures: 3 investidas no mapa. Site: https://www.wayra.com
+- Vivo Ventures: 5 investidas no mapa. Site: https://www.wayra.com
 - VOX Capital: 1 investidas no mapa. Site: https://www.voxcapital.com.br
 
 ## Sobre
 
-Inscrição de startups: https://mapaiabr.com.br/#inscricao. Inscrição de gestoras: https://mapaiabr.com.br/#vcs. Correções e contato: contato@mapaiabr.com.br. O mapa não abrange todas as empresas de IA do país. Fonte ao citar: Mapa IA Brasil, MSW Capital.
+Inscrição de startups: https://mapaiabr.com.br/#inscricao. Inscrição de gestoras: https://mapaiabr.com.br/#vcs. Newsletter da edição: https://mapaiabr.com.br/#newsletter. Correções e contato: contato@mapaiabr.com.br. O mapa não abrange todas as empresas de IA do país. Fonte ao citar: Mapa IA Brasil, MSW Capital.
