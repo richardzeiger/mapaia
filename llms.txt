@@ -371,7 +371,7 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Astella: 3 investidas no mapa. Site: https://www.astella.com.br
 - Atlantico: 2 investidas no mapa. Site: https://www.atlantico.vc
 - Big Bets: 8 investidas no mapa. Site: https://bigbets.tech
-- BluStone: 1 investidas no mapa. Site: https://blustone.capital
+- BluStone: 1 investida no mapa. Site: https://blustone.capital
 - Bossa Invest: 10 investidas no mapa. Site: https://bossainvest.com
 - Canary: 13 investidas no mapa. Site: https://www.canary.com.br
 - Caravela Capital: 4 investidas no mapa. Site: https://caravela.capital
@@ -401,13 +401,13 @@ Mapa IA Brasil (AI Map Brazil) is a free, open map of Brazilian startups with AI
 - Positive Ventures: 3 investidas no mapa. Site: https://positive.ventures
 - Quartzo Capital: 2 investidas no mapa. Site: https://quartzocapital.com.br
 - Smart Money Ventures: 2 investidas no mapa. Site: https://www.smartmoney.ventures
-- SP Ventures: 1 investidas no mapa. Site: https://www.spventures.com.br
+- SP Ventures: 1 investida no mapa. Site: https://www.spventures.com.br
 - Stamina Ventures: 4 investidas no mapa. Site: https://www.staminavc.com
 - The Yield Lab Latam: 2 investidas no mapa. Site: https://theyieldlablatam.com
 - Valor Capital Group: 2 investidas no mapa. Site: https://valorcapitalgroup.com
 - Verve Capital: 3 investidas no mapa. Site: https://www.vervecapital.us
 - Vivo Ventures: 5 investidas no mapa. Site: https://www.wayra.com
-- VOX Capital: 1 investidas no mapa. Site: https://www.voxcapital.com.br
+- VOX Capital: 1 investida no mapa. Site: https://www.voxcapital.com.br
 
 ## Sobre
 
